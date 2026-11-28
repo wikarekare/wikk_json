@@ -11,3 +11,4 @@ lib/nil.rb
 lib/numeric.rb
 lib/string.rb
 lib/datetime.rb
+test/test_wikk_json.rb
