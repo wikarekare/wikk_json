@@ -14,6 +14,7 @@ require 'hoe'
 Hoe.plugin :yard
 
 Hoe.spec 'wikk_json' do
+  self.version = "0.1.5"   # Now have to include version here
   self.readme_file = 'README.md'
   self.developer( 'Rob Burrowes', 'rob@wikarekare.org')
   self.homepage = 'https://github.com/wikarekare/wikk_json'
